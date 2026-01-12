@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task 4 - Form Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Register</h2>
+
+  <nav>
+    <button onclick="showPage('form')">Form</button>
+    <button onclick="showPage('success')">Success</button>
+  </nav>
+
+  <div id="formPage">
+    <form id="registerForm">
+      <input type="text" id="name" placeholder="Name"><br>
+      <input type="email" id="email" placeholder="Email"><br>
+      <input type="password" id="password" placeholder="Password"><br>
+
+      <p id="strength"></p>
+
+      <button type="submit">Submit</button>
+      <p id="error"></p>
+    </form>
+  </div>
+
+  <div id="successPage" style="display:none;">
+    <h2>Form Submitted Successfully</h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
